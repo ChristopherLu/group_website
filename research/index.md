@@ -7,7 +7,11 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-At RoMA, our research focuses on developing foundation models for next-generation robotics. Our work spans multiple domains including computer vision, SLAM, sensor fusion, and deep learning.
+At RoMA, we scale foundation models for embodied AI. Our research focuses on three themes:
+
+1. **Generalisation in the wild**: robust perception and policies across sensors and tasks, with transfer to unfamiliar environments.
+2. **Efficiency for the runtime**: efficient model inference on limited hardware, with shorter delays between observation and action.
+3. **Trustworthy robot actions**: grounding model decisions in precise control, using feedback to improve reliability.
 
 {% include section.html %}
 

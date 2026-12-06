@@ -2,14 +2,19 @@
 ---
 
 <!-- # Rome wasn’t built in a day — research at RoMA is built step by step. -->
-At [UCL](https://www.ucl.ac.uk/) [RoMA Lab](https://christopherlu.github.io/group_website/), we scale foundation models to Visual–Language–Action (VLA) systems for robotics, transforming multimodal perception into intelligent, goal-directed behavior. Our work explores VLA systems built on vision–language and world models, enabling perception, reasoning, and control in embodied settings. We advance embodied AI by tackling **generalization** across different sensors and tasks, computational **efficiency** on resource-constrained hardware, and **trustworthy** human–robot interaction, with the goal of enabling autonomous systems that operate reliably in  **complex, dynamic environments**.
+At [UCL](https://www.ucl.ac.uk/) [RoMA Lab](https://christopherlu.github.io/group_website/), we scale foundation models for embodied AI. Our research focuses on three themes:
+
+1. **Generalisation in the wild**: robust perception and policies across sensors and tasks, with transfer to unfamiliar environments.
+2. **Efficiency for the runtime**: efficient model inference on limited hardware, with shorter delays between observation and action.
+3. **Trustworthy robot actions**: grounding model decisions in precise control, using feedback to improve reliability.
+
 {% include section.html %}
 
 <!-- ## Highlights -->
 
 {% capture text %}
 
-We develop advanced foundation models for robotic systems, focusing on multimodal perception, planning, and control. Our research spans computer vision, machine learning, and robotic manipulation.
+We scale foundation models for embodied AI, with robots that generalise in the wild, run efficiently on limited hardware, and act in ways people can trust.
 
 {%
   include button.html
@@ -24,7 +29,7 @@ We develop advanced foundation models for robotic systems, focusing on multimoda
 
 {%
   include feature.html
-  image="images/research_cover.png"
+  image="images/research_cover.jpg"
   link="research"
   title="Our Research"
   text=text
@@ -73,7 +78,7 @@ We are building a dynamic team of researchers passionate about robotics and AI, 
 
 {%
   include feature.html
-  image="images/group_photo_2026.png"
+  image="images/group_photo_2026.jpg"
   link="team"
   title="Our Team"
   text=text
