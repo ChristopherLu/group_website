@@ -75,6 +75,23 @@
   link: https://doi.org/hcqsx6
   plugin: dblp.py
   file: dblp.yaml
+- id: doi:10.1109/IROS61738.2026.11777016
+  title: 'Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about
+    Robustness and Attend to Task-Relevant Visual Cues'
+  authors:
+  - Nikolaos Tsagkas
+  - Andreas Sochopoulos
+  - Duolikun Danier
+  - Sethu Vijayakumar
+  - Alexandros Kouris
+  - Oisin Mac Aodha
+  - Chris Xiaoxuan Lu
+  publisher: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems
+    (IROS)
+  date: '2026-09-01'
+  link: https://doi.org/hcv7cv
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1145/3812836.3814754
   title: Automating Model Deployment on Mobile Devices
   authors:
@@ -207,22 +224,6 @@
   publisher: Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems
   date: '2025-05-06'
   link: https://doi.org/hbmrtp
-  plugin: dblp.py
-  file: dblp.yaml
-- id: doi:10.48550/arXiv.2511.10762
-  title: 'Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about
-    Robustness and Attend to Task-Relevant Visual Cues'
-  authors:
-  - Nikolaos Tsagkas
-  - Andreas Sochopoulos
-  - Duolikun Danier
-  - Sethu Vijayakumar
-  - Alexandros Kouris
-  - Oisin Mac Aodha
-  - Chris Xiaoxuan Lu
-  publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/hbmrtt
   plugin: dblp.py
   file: dblp.yaml
 - id: doi:10.1016/j.engappai.2024.107939

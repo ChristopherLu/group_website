@@ -112,6 +112,24 @@
 <stream>streams/conf/icra</stream>
 </inproceedings>
 </r>
+<r><inproceedings key="conf/iros/TsagkasSDVKAL26" mdate="2026-12-03">
+<author pid="253/1483">Nikolaos Tsagkas</author>
+<author pid="285/6237">Andreas Sochopoulos</author>
+<author pid="286/5096">Duolikun Danier</author>
+<author pid="68/1347">Sethu Vijayakumar</author>
+<author pid="172/0699">Alexandros Kouris</author>
+<author pid="90/8653">Oisin Mac Aodha</author>
+<author pid="154/4313">Chris Xiaoxuan Lu</author>
+<title>Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about Robustness and Attend to Task-Relevant Visual Cues.</title>
+<booktitle>IROS</booktitle>
+<year>2026</year>
+<pages>6815-6822</pages>
+<crossref>conf/iros/2026</crossref>
+<ee>https://doi.org/10.1109/IROS61738.2026.11777016</ee>
+<url>db/conf/iros/iros2026.html#TsagkasSDVKAL26</url>
+<stream>streams/conf/iros</stream>
+</inproceedings>
+</r>
 <r><inproceedings key="conf/mobisys/ShenYHMZL26" mdate="2026-07-04">
 <author orcid="0000-0001-7661-6432" pid="303/7402">Leming Shen</author>
 <author orcid="0000-0002-5202-7892" pid="82/6362-18">Qiang Yang 0018</author>

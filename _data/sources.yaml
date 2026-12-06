@@ -9,3 +9,6 @@
   date: '2024-05-22'
   publisher: NeurIPS
   image: images/works/radarocc.png
+# Crossref appends a stray "<sup>†</sup>" to this title; override it
+- id: doi:10.1109/IROS61738.2026.11777016
+  title: 'Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about Robustness and Attend to Task-Relevant Visual Cues'
